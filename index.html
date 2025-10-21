@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Friends Directory</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>FRIENDS</h1>
+  </header>
+
+  <main>
+    <section id="friends-section" class="card">
+      <h2>Friends List</h2>
+      <table id="friends-table">
+        <thead>
+          <tr><th>Name</th><th>Email</th><th>Contact</th><th>City</th></tr>
+        </thead>
+        <tbody>
+          <!-- rows injected by script.js -->
+        </tbody>
+      </table>
+      <button id="add-sample">Add Sample Friends</button>
+    </section>
+
+    <section id="contact-section" class="card">
+      <h2>Contact Form</h2>
+      <form id="contactForm" autocomplete="off">
+        <input type="text" id="name" placeholder="Name" required />
+        <input type="email" id="email" placeholder="Email" required />
+        <input type="tel" id="phone" placeholder="Contact number" />
+        <textarea id="message" placeholder="Message"></textarea>
+        <button type="submit">Submit</button>
+      </form>
+      <div id="formResult" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Friends Directory — created by MASTER</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
